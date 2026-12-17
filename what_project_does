@@ -1,0 +1,16 @@
+Your project takes any engineering topic, finds real published papers, compares their methods and results, and writes an IEEE-style literature review with verified citations.
+
+What it does
+
+• Searches real sources: Turns a topic into focused technical queries and pulls paper metadata, abstracts, and DOIs from scholarly databases.
+• Extracts technical facts: Pulls out each paper's method, test setup, reported numbers (like accuracy, latency, or memory), and known limits.
+• Groups by method: Organizes papers by approach instead of summarizing them one by one, then builds a side-by-side comparison table.
+• Spots the gap: Highlights where existing designs still fall short so a researcher or student knows what to build next.
+• Formats and checks citations: Assigns bracket numbers in exact order of first appearance, matches them to a verified IEEE reference list, and flags unsupported claims before saving the draft.
+
+Why it matters
+
+• Saves hours of manual work: Finding, filtering, reading, and lining up metrics across a dozen papers normally takes days.
+• Stops fake citations: Standard chat tools often invent paper titles, authors, or numbers. Grounding every line in fetched metadata keeps references real.
+• Fixes messy formatting: IEEE rules are picky about Roman-numeral headings, table labels, and appearance-ordered bracket numbers. Handling those rules in code removes manual errors.
+• Gives usable engineering insight: A simple summary only tells you what papers exist. Comparing metrics, test conditions, and limits shows which method actually fits a real constraint.
